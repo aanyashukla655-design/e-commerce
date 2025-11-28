@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p1",
+    "title": "Classic White T-Shirt",
+    "description": "Comfortable cotton tee — perfect for everyday wear.",
+    "price": 249,
+    "imageURL": "https://via.placeholder.com/600x400?text=Classic+White+T-Shirt",
+    "category": "Apparel",
+    "stock": 25
+  },
+  {
+    "id": "p2",
+    "title": "Wireless Headphones",
+    "description": "Over-ear wireless headphones with long battery life.",
+    "price": 2999,
+    "imageURL": "https://via.placeholder.com/600x400?text=Wireless+Headphones",
+    "category": "Electronics",
+    "stock": 12
+  },
+  {
+    "id": "p3",
+    "title": "Stainless Steel Water Bottle",
+    "description": "Keeps your drinks cold for 24 hours and hot for 12.",
+    "price": 799,
+    "imageURL": "https://via.placeholder.com/600x400?text=Water+Bottle",
+    "category": "Home",
+    "stock": 40
+  },
+  {
+    "id": "p4",
+    "title": "Yoga Mat",
+    "description": "Non-slip yoga mat with extra cushioning.",
+    "price": 999,
+    "imageURL": "https://via.placeholder.com/600x400?text=Yoga+Mat",
+    "category": "Fitness",
+    "stock": 18
+  },
+  {
+    "id": "p5",
+    "title": "Ceramic Coffee Mug",
+    "description": "Large capacity mug, dishwasher safe.",
+    "price": 349,
+    "imageURL": "https://via.placeholder.com/600x400?text=Coffee+Mug",
+    "category": "Kitchen",
+    "stock": 60
+  },
+  {
+    "id": "p6",
+    "title": "Smart Watch",
+    "description": "Track steps, notifications, and heart rate.",
+    "price": 5999,
+    "imageURL": "https://via.placeholder.com/600x400?text=Smart+Watch",
+    "category": "Electronics",
+    "stock": 8
+  },
+  {
+    "id": "p7",
+    "title": "Running Shoes",
+    "description": "Lightweight shoes designed for comfort and speed.",
+    "price": 2499,
+    "imageURL": "https://via.placeholder.com/600x400?text=Running+Shoes",
+    "category": "Footwear",
+    "stock": 30
+  },
+  {
+    "id": "p8",
+    "title": "LED Desk Lamp",
+    "description": "Adjustable brightness with touch control.",
+    "price": 1199,
+    "imageURL": "https://via.placeholder.com/600x400?text=LED+Desk+Lamp",
+    "category": "Home",
+    "stock": 22
+  }
+]
